@@ -1,0 +1,129 @@
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.5;
+        color: #1f2937;
+        background-color: #f3f4f6;
+        margin: 0;
+        padding: 24px;
+    }
+
+    .container-planos {
+        max-width: 1000px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        padding: 32px;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+        margin-top: 0;
+        margin-bottom: 6px;
+        color: #111827;
+    }
+
+    .subtitulo {
+        margin-top: 0;
+        margin-bottom: 24px;
+        color: #4b5563;
+    }
+
+    .tabela-responsiva {
+        overflow-x: auto;
+    }
+
+    .tabela-planos {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 680px;
+    }
+
+    .tabela-planos th,
+    .tabela-planos td {
+        border: 1px solid #d1d5db;
+        padding: 14px 16px;
+        vertical-align: top;
+    }
+
+    .tabela-planos thead th,
+    .tabela-planos tbody th, 
+    .tabela-planos tfoot th {
+        text-align: left;
+    }
+
+    .tabela-planos thead th {
+        background-color: #1e293b;
+        color: #ffffff;
+        text-align: center;
+    }
+
+    .tabela-planos thead th:first-child {
+        text-align: left;
+    }
+
+    .tabela-planos tbody td, 
+    .tabela-planos tfoot td {
+        text-align: center;
+    }
+
+    .tabela-planos tbody th {
+        background-color: #f8fafc;
+        color: #0f172a;
+    }
+
+    .tabela-planos tfoot th,
+    .tabela-planos tfoot td {
+        background-color: #1d4ed8;
+        color: #ffffff;
+    }
+
+    .tabela-planos tbody td.destaque,
+    .tabela-planos tfoot td.destaque {
+        background-color: #eff6ff;
+        border-left: 2px solid #2563eb;
+        border-right: 2px solid #2563eb;
+    }
+
+    .lista-celula {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: left;
+    }
+
+    .lista-celula li {
+        margin-bottom: 6px;
+    }
+
+    .lista-celula li:last-child {
+        margin-bottom: 0;
+    }
+
+    .btn-plano {
+        padding: 10px 16px;
+        font-size: 0.95rem;
+        font-weight: bold;
+        color: #1e293b;
+        background-color: #e2e8f0;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .btn-plano:hover {
+        background-color: #cbd5e1;
+    }
+
+    .btn-destaque {
+        color: #ffffff;
+        background-color: #2563eb;
+        border-color: #2563eb;
+    }
+
+    .btn-destaque:hover {
+        background-color: #1d4ed8;
+    }
